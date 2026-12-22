@@ -1,0 +1,107 @@
+
+html {
+    width: 100%;
+    height: 100%;
+    background-image: url("cafe.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+body {
+    margin: 0;
+}
+
+.header {
+    width: 100%;
+    height: 80px;
+    border: 2px dotted rgba(0, 0, 0, 0);
+}
+
+.nav {
+    position: fixed;
+    width: 800px;
+    height: 60px;
+    border: 1px solid rgba(0, 0, 0, 0);
+    margin-top: 10px;
+    margin-left: 360px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+}
+
+.nav a {
+    margin: 20px;
+    font-size: 20px;
+    margin-left: 85px;
+    color: #263d2b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.shopname {
+    width: 100%;
+    height: 130px;
+    border: 1px solid rgba(0, 0, 0, 0);
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: 85px;
+    margin-top: 130px;
+    background-color: rgba(238, 235, 215, 0.65);
+    color: #263d2b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.lilcontent {
+    width: 100%;
+    height: 150px;
+    border: 1px solid rgba(0, 0, 0, 0);
+    text-align: center;
+    font-size: 25px;
+    background-color: rgba(238, 235, 215, 0.65);
+    color: #354b38;
+    box-sizing: border-box;
+    padding-top: 1px;
+}
+
+.lilcontent h2 {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.order {
+    margin-top: 90px;
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 1px solid rgba(0, 0, 0, 0);
+    width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.order a {
+    color: #263d2b;
+    background-color: #e9e5ce;
+    padding: 12px;
+    text-decoration: none;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 25px;
+    width: 100%;
+    border: 1px solid rgba(0, 0, 0, 0);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    margin: 5px;
+    text-align: center;
+    background-color: rgba(238, 235, 215, 0.75);
+    color: #263d2b;
+}
